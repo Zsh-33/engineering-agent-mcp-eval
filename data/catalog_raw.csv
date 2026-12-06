@@ -1,0 +1,9 @@
+part,vin_min,vin_max,iout_max,iq_typ,source_url,access_date
+TPS7A02,1.5 V,6 V,0.2 A,0.000025 mA,https://www.ti.com/product/TPS7A02,2026-12-06
+TPS7A05,1.4 V,5.5 V,0.2 A,0.001 mA,https://www.ti.com/product/TPS7A05,2026-12-06
+TPS7A20,1.6 V,6 V,0.3 A,0.0065 mA,https://www.ti.com/product/TPS7A20,2026-12-06
+TLV755P,1.45 V,5.5 V,0.5 A,0.025 mA,https://www.ti.com/product/TLV755P,2026-12-06
+LP5907,2.2 V,5.5 V,0.25 A,0.012 mA,https://www.ti.com/product/LP5907,2026-12-06
+TLV767,2.5 V,16 V,1 A,0.05 mA,https://www.ti.com/product/TLV767,2026-12-06
+LM1117,2.6 V,15 V,0.8 A,5 mA,https://www.ti.com/product/LM1117,2026-12-06
+TPS7A49,3 V,36 V,0.15 A,0.06 mA,https://www.ti.com/product/TPS7A49,2026-12-06

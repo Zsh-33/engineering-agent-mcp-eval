@@ -1,0 +1,74 @@
+[
+  {
+    "part": "TPS7A02",
+    "vin_min_v": "1.5",
+    "vin_max_v": "6",
+    "iout_max_a": "0.2",
+    "iq_typ_ma": "0.000025",
+    "source_url": "https://www.ti.com/product/TPS7A02",
+    "access_date": "2026-12-06"
+  },
+  {
+    "part": "TPS7A05",
+    "vin_min_v": "1.4",
+    "vin_max_v": "5.5",
+    "iout_max_a": "0.2",
+    "iq_typ_ma": "0.001",
+    "source_url": "https://www.ti.com/product/TPS7A05",
+    "access_date": "2026-12-06"
+  },
+  {
+    "part": "TPS7A20",
+    "vin_min_v": "1.6",
+    "vin_max_v": "6",
+    "iout_max_a": "0.3",
+    "iq_typ_ma": "0.0065",
+    "source_url": "https://www.ti.com/product/TPS7A20",
+    "access_date": "2026-12-06"
+  },
+  {
+    "part": "TLV755P",
+    "vin_min_v": "1.45",
+    "vin_max_v": "5.5",
+    "iout_max_a": "0.5",
+    "iq_typ_ma": "0.025",
+    "source_url": "https://www.ti.com/product/TLV755P",
+    "access_date": "2026-12-06"
+  },
+  {
+    "part": "LP5907",
+    "vin_min_v": "2.2",
+    "vin_max_v": "5.5",
+    "iout_max_a": "0.25",
+    "iq_typ_ma": "0.012",
+    "source_url": "https://www.ti.com/product/LP5907",
+    "access_date": "2026-12-06"
+  },
+  {
+    "part": "TLV767",
+    "vin_min_v": "2.5",
+    "vin_max_v": "16",
+    "iout_max_a": "1",
+    "iq_typ_ma": "0.05",
+    "source_url": "https://www.ti.com/product/TLV767",
+    "access_date": "2026-12-06"
+  },
+  {
+    "part": "LM1117",
+    "vin_min_v": "2.6",
+    "vin_max_v": "15",
+    "iout_max_a": "0.8",
+    "iq_typ_ma": "5",
+    "source_url": "https://www.ti.com/product/LM1117",
+    "access_date": "2026-12-06"
+  },
+  {
+    "part": "TPS7A49",
+    "vin_min_v": "3",
+    "vin_max_v": "36",
+    "iout_max_a": "0.15",
+    "iq_typ_ma": "0.06",
+    "source_url": "https://www.ti.com/product/TPS7A49",
+    "access_date": "2026-12-06"
+  }
+]

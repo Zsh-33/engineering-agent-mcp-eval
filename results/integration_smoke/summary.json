@@ -1,0 +1,56 @@
+{
+  "mode": "mock_integration",
+  "model": "scripted-fixture-v1",
+  "split": "all",
+  "seed": 42,
+  "temperature": 0,
+  "planned_cases": 48,
+  "planned_runs": 48,
+  "prompts": [
+    "optimized"
+  ],
+  "created_utc": "2026-12-06T02:36:13.152978+00:00",
+  "attempted_runs": 48,
+  "complete": true,
+  "no_execution_errors": true,
+  "by_prompt": {
+    "optimized": {
+      "attempted": 48,
+      "execution_errors": 0,
+      "strict_success_count": 48,
+      "strict_success_rate": 1.0,
+      "strict_success_wilson_95_exploratory": null,
+      "answer_rate": 1.0,
+      "format_rate": 1.0,
+      "citation_rate": 1.0,
+      "tool_path_rate": 1.0,
+      "dual_server_cases": 24,
+      "tool_calls": 80,
+      "tool_errors": 0,
+      "mean_latency_seconds": 0.029,
+      "failure_counts": {},
+      "by_kind": {
+        "conversion": {
+          "n": 16,
+          "strict_success_rate": 1.0,
+          "tool_path_rate": 1.0
+        },
+        "lookup": {
+          "n": 16,
+          "strict_success_rate": 1.0,
+          "tool_path_rate": 1.0
+        },
+        "range": {
+          "n": 8,
+          "strict_success_rate": 1.0,
+          "tool_path_rate": 1.0
+        },
+        "refusal": {
+          "n": 8,
+          "strict_success_rate": 1.0,
+          "tool_path_rate": 1.0
+        }
+      }
+    }
+  }
+}
