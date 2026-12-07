@@ -6,7 +6,7 @@
 
 > **Verified (local deterministic API fixture, not a live LLM):** 48/48 test flows pass, 24 questions use both independent MCP servers, 80 real MCP tool calls, 0 tool errors. These figures validate the engineering integration and scorer; they are not LLM accuracy or evidence that the optimized prompt improves a real model.
 
-[离线轨迹演示（下载后用浏览器打开）](demo.html) · [联调报告](results/integration_smoke/REPORT.md) · [逐题轨迹](results/integration_smoke/traces.jsonl) · [项目解读](docs/LEARNING_GUIDE.md) · [数据来源](data/README.md)
+[离线轨迹演示（下载后用浏览器打开）](demo.html) · [联调报告](results/integration_smoke/REPORT.md) · [逐题轨迹](results/integration_smoke/traces.jsonl) · [数据来源](data/README.md)
 
 ## 1. Architecture
 
